@@ -17,7 +17,7 @@ from utils.security import verify_token, get_current_user_id
 from utils.validators import validate_coordinates
 from services.geofencing import check_geofence_violation, calculate_distance, is_point_in_polygon
 from services.notifications import send_geofence_alert
-from config.redis_client import update_tourist_location, get_tourist_location
+from config.redis import update_tourist_location, get_tourist_location
 
 router = APIRouter()
 security = HTTPBearer()

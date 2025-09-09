@@ -13,7 +13,7 @@ from datetime import datetime, timedelta
 from config.database import get_db, User, TouristProfile, AuthorityProfile, Incident, LocationTracking, GeofenceZone, AIAnalysis
 from schemas.authority import AuthorityDashboardResponse, TouristOverviewResponse, EmergencyAlertResponse, SystemStatsResponse
 from utils.security import verify_token, get_current_user_id
-from config.redis_client import get_all_active_locations, get_emergency_alert
+from config.redis import get_all_active_locations, get_emergency_alert
 
 router = APIRouter()
 security = HTTPBearer()

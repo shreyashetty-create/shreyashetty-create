@@ -7,6 +7,9 @@ from jose import JWTError, jwt
 from datetime import datetime, timedelta
 import os
 from dotenv import load_dotenv
+from datetime import datetime, timedelta
+from typing import Optional
+
 
 load_dotenv()
 

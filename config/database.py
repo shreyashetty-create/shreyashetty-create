@@ -16,7 +16,11 @@ from dotenv import load_dotenv
 load_dotenv()
 
 # Database URL
-DATABASE_URL = os.getenv("DATABASE_URL", "postgresql://user:password@localhost/tourist_safety")
+#DATABASE_URL = os.getenv(postgresql://postgres:Team%40rr%40yQ6123@db.ryahyyogcryhfowznxca.supabase.co:5432/postgres, postgresql://postgres:Team%40rr%40yQ6123@db.ryahyyogcryhfowznxca.supabase.co:5432/postgres)
+DATABASE_URL = os.getenv(
+    "DATABASE_URL",
+    "postgresql://postgres:Team%40rr%40yQ6123@db.ryahyyogcryhfowznxca.supabase.co:5432/postgres"
+)
 
 # Create engine
 engine = create_engine(DATABASE_URL, echo=True)

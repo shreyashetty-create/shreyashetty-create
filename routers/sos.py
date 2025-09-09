@@ -16,7 +16,7 @@ from utils.security import verify_token, get_current_user_id
 from utils.validators import validate_coordinates, validate_incident_type, validate_severity
 from services.notifications import send_emergency_sms, send_sos_alert_to_authorities
 from services.geofencing import get_nearest_safe_zone, get_evacuation_route
-from config.redis_client import set_emergency_alert, get_emergency_alert, clear_emergency_alert
+from config.redis import set_emergency_alert, get_emergency_alert, clear_emergency_alert
 
 router = APIRouter()
 security = HTTPBearer()
