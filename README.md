@@ -1,8 +1,7 @@
 Hi, I'm Shreya Shetty!
-I'm a first-year Artificial Intelligence and Data Science student at KJ Somaiya College of Engineering. 
+I'm a Third-year Artificial Intelligence and Data Science student at KJ Somaiya College of Engineering. 
 I'm passionate about data, technology, and solving real-world problems through innovative ideas. 
-Currently exploring Python, C++, and the world of hackathons, 
-I'm also a part of the Marine Robotics Team where I contribute to outreach and creativity. 
+Currently exploring Python, C++, ML and the world of hackathons, 
 Always curious, always learning!
 
 <!---
